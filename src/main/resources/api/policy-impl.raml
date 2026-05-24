@@ -1,0 +1,20 @@
+#%RAML 1.0
+title: policy-impl
+version: v1
+protocols:
+  - HTTPS
+mediaType: 
+- application/json
+
+/student:
+  get:
+    responses:
+      200:
+        body:
+          example:
+            {
+              "name": "student 1",
+              "age": 10,
+              "city": "bangalore"
+
+            }
